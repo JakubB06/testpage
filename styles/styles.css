@@ -1,0 +1,34 @@
+header {
+    background-color: darkkhaki;
+    border: 2px;
+}
+.henimage {
+    width: 10%;
+    height: 10%
+}
+nav {
+    text-align: center;
+    background-color: green;
+}
+button {
+    background-color: lightgrey;
+}
+.centerimage {
+    float: center;
+}
+section {
+    text-align: left;
+    background-color: black;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    background-color: darkkhaki;
+    border: 2px;
+}
+
+h1 {
+    text-align: right;
+}
+
